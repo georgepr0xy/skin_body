@@ -17,9 +17,9 @@ export default function Navbar() {
                     </div>
                     <div className="nav-item">
                         <ul className="flex gap-4 text-[#512729]">
-                           <Link href="/about"><li>Shop</li></Link>
-                            <li>Home</li>
-                            <Link href="/ourstory"><li>Our Story</li></Link>
+                           <Link href="/"><li>Home</li></Link>
+                            <Link href="/skin"><li>Skin</li></Link>
+                            <Link href="/body"><li>Body</li></Link>
                             <Link href="/contact"><li>Contact Us</li></Link>
                         </ul>
 
